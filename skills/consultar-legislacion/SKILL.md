@@ -1,6 +1,6 @@
 ---
 name: consultar-legislacion
-description: Trae de Jurisprudenciator el texto vigente y literal de artículos de leyes españolas y normas de la Unión Europea, y localiza normas por materia. Úsala cuando pregunten qué dice un artículo («art. 1124 CC», «394 LEC», «56 del Estatuto», «17 RGPD»), cuando haya que citar o transcribir un precepto, cuando pregunten si una norma sigue vigente o cuándo se reformó, qué ley regula una materia, o la redacción de la normativa de vivienda y turismo en una fecha concreta.
+description: "Trae de Jurisprudenciator el texto vigente y literal de artículos de leyes españolas y normas de la Unión Europea, y localiza normas por materia. Úsala cuando pregunten qué dice un artículo («art. 1124 CC», «394 LEC», «56 del Estatuto», «17 RGPD»), cuando haya que citar o transcribir un precepto, cuando pregunten si una norma sigue vigente o cuándo se reformó, qué ley regula una materia, o la redacción de la normativa de vivienda y turismo en una fecha concreta."
 ---
 
 # Consultar legislación vigente

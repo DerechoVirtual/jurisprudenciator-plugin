@@ -1,6 +1,6 @@
 ---
 name: sociedades-y-registros
-description: Consulta en Jurisprudenciator los datos registrales de una sociedad y la doctrina registral. Úsala cuando haya que identificar a una empresa por su nombre o su CIF antes de demandarla, requerirla o contratar con ella; saber quién es su administrador o apoderado, su domicilio social, si está disuelta, en concurso o en liquidación; ver los actos publicados en el BORME; o buscar resoluciones de la Dirección General de Seguridad Jurídica y Fe Pública sobre una calificación del Registro de la Propiedad o Mercantil.
+description: "Consulta en Jurisprudenciator los datos registrales de una sociedad y la doctrina registral. Úsala cuando haya que identificar a una empresa por su nombre o su CIF antes de demandarla, requerirla o contratar con ella; saber quién es su administrador o apoderado, su domicilio social, si está disuelta, en concurso o en liquidación; ver los actos publicados en el BORME; o buscar resoluciones de la Dirección General de Seguridad Jurídica y Fe Pública sobre una calificación del Registro de la Propiedad o Mercantil."
 ---
 
 # Sociedades y registros

@@ -25,8 +25,8 @@ Claude a la herramienta que corresponde:
 | Administrador, domicilio o situación de una sociedad; doctrina registral | `sociedades-y-registros` |
 | La ordenanza de un ayuntamiento: terrazas, ruido, ZBE, IBI, plusvalía | `ordenanzas-municipales` |
 
-Además: `jurisprudenciator` (mapa de todas las herramientas), `redaccion-rapida` (escritos
-completos) y `perfil-de-estilo` (tu forma de escribir).
+Además: `jurisprudenciator` (mapa de todas las herramientas) y `perfil-de-estilo` (tu forma de
+escribir).
 
 ## Primer uso: tu estilo
 
@@ -38,8 +38,7 @@ Jurisprudenciator.
 
 Si ya tienes Jurisprudenciator conectado en Claude con tu URL personal
 (https://jurisprudenciator.lexiaipro.org/instalacion), se usa ese; si no, conecta el que trae el plugin e
-inicia sesión con tu cuenta. El plugin trae también, opcionales, Google Drive, Gmail, Google Calendar,
-Microsoft 365, Dropbox, Box y DocuSign.
+inicia sesión con tu cuenta. El plugin trae también, opcionales, Google Drive, Dropbox, Box y DocuSign.
 
 ## Qué datos envía
 

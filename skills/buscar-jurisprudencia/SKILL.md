@@ -1,6 +1,6 @@
 ---
 name: buscar-jurisprudencia
-description: Busca y lee sentencias y autos españoles en Jurisprudenciator y devuelve el párrafo literal con su ECLI. Úsala cuando pidan jurisprudencia, sentencias, doctrina o «qué dicen los tribunales» sobre una cuestión; la línea del Tribunal Supremo; sentencias de una Audiencia Provincial, un TSJ o un juzgado concretos; sentencias del Tribunal Constitucional o del TJUE; sentencias a favor y en contra de una tesis; jurisprudencia para fundamentar una demanda, un recurso o un informe; o un informe de jurisprudencia sobre un tema.
+description: "Busca y lee sentencias y autos españoles en Jurisprudenciator y devuelve el párrafo literal con su ECLI. Úsala cuando pidan jurisprudencia, sentencias, doctrina o «qué dicen los tribunales» sobre una cuestión; la línea del Tribunal Supremo; sentencias de una Audiencia Provincial, un TSJ o un juzgado concretos; sentencias del Tribunal Constitucional o del TJUE; sentencias a favor y en contra de una tesis; jurisprudencia para fundamentar una demanda, un recurso o un informe; o un informe de jurisprudencia sobre un tema."
 ---
 
 # Buscar jurisprudencia

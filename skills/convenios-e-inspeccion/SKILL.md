@@ -1,6 +1,6 @@
 ---
 name: convenios-e-inspeccion
-description: Localiza en Jurisprudenciator el convenio colectivo aplicable y los criterios técnicos de la Inspección de Trabajo. Úsala cuando pregunten qué convenio se aplica a una empresa, un sector o una provincia; por tablas salariales, jornada, vacaciones, permisos, categorías, pluses, antigüedad, periodo de prueba o preaviso según convenio; si un convenio sigue vigente o está denunciado; para calcular un finiquito, una indemnización o unas diferencias salariales; o por el criterio de la Inspección de Trabajo en una actuación o un acta.
+description: "Localiza en Jurisprudenciator el convenio colectivo aplicable y los criterios técnicos de la Inspección de Trabajo. Úsala cuando pregunten qué convenio se aplica a una empresa, un sector o una provincia; por tablas salariales, jornada, vacaciones, permisos, categorías, pluses, antigüedad, periodo de prueba o preaviso según convenio; si un convenio sigue vigente o está denunciado; para calcular un finiquito, una indemnización o unas diferencias salariales; o por el criterio de la Inspección de Trabajo en una actuación o un acta."
 ---
 
 # Convenios colectivos e Inspección de Trabajo

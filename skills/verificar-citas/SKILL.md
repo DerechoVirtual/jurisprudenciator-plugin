@@ -1,6 +1,6 @@
 ---
 name: verificar-citas
-description: Comprueba en Jurisprudenciator que las sentencias y los artículos citados en un texto existen y dicen lo que se les atribuye. Úsala cuando pidan revisar o verificar las citas de una demanda, un recurso, un informe o un contrato; cuando pregunten «¿existe esta sentencia?» o den un ECLI, un ROJ o un «STS 123/2020» para comprobar; cuando traigan un texto escrito por otra IA; y siempre antes de dar por terminado un escrito que cite jurisprudencia o legislación.
+description: "Comprueba en Jurisprudenciator que las sentencias y los artículos citados en un texto existen y dicen lo que se les atribuye. Úsala cuando pidan revisar o verificar las citas de una demanda, un recurso, un informe o un contrato; cuando pregunten «¿existe esta sentencia?» o den un ECLI, un ROJ o un «STS 123/2020» para comprobar; cuando traigan un texto escrito por otra IA; y siempre antes de dar por terminado un escrito que cite jurisprudencia o legislación."
 ---
 
 # Verificar las citas de un texto

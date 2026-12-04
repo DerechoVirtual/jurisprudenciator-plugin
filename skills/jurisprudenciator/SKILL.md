@@ -1,6 +1,6 @@
 ---
 name: jurisprudenciator
-description: Guía general del conector Jurisprudenciator, con el mapa completo de sus herramientas y la regla de no trabajar sin él. Úsala en cualquier tarea de Derecho español que mezcle varias fuentes o que no encaje en una skill más concreta del plugin, al redactar o revisar un escrito jurídico, al empezar a trabajar un asunto, y cuando pregunten qué puede hacer Jurisprudenciator, cómo se conecta o por qué no responde.
+description: "Guía general del conector Jurisprudenciator, con el mapa completo de sus herramientas y la regla de no trabajar sin él. Úsala en cualquier tarea de Derecho español que mezcle varias fuentes o que no encaje en una skill más concreta del plugin, al redactar o revisar un escrito jurídico, al empezar a trabajar un asunto, y cuando pregunten qué puede hacer Jurisprudenciator, cómo se conecta o por qué no responde."
 ---
 
 # Jurisprudenciator: qué herramienta usar para cada cosa
@@ -72,7 +72,6 @@ Cuando la tarea sea una sola de estas, sigue su skill, que trae el procedimiento
 | Un inmueble o una finca | `datos-catastro` |
 | Una sociedad o una calificación registral | `sociedades-y-registros` |
 | Norma de un ayuntamiento | `ordenanzas-municipales` |
-| Redactar un escrito completo | `redaccion-rapida` |
 
 ## Flujo para citar jurisprudencia
 
@@ -97,7 +96,6 @@ Cuando la tarea sea una sola de estas, sigue su skill, que trae el procedimiento
 
 ## Conectores del despacho (opcionales)
 
-El plugin trae además Google Drive, Gmail, Google Calendar, Microsoft 365 (Outlook, OneDrive,
-SharePoint), Dropbox, Box y DocuSign. El abogado conecta solo los que usa. Sirven para leer los
-documentos del asunto, preparar correos, anotar señalamientos y firmar hojas de encargo; nunca
+El plugin trae además Google Drive, Dropbox, Box y DocuSign. El abogado conecta solo los que usa. Sirven para leer los
+documentos del asunto y firmar hojas de encargo; nunca
 sustituyen a Jurisprudenciator como fuente de jurisprudencia o legislación.

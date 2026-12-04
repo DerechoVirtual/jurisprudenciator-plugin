@@ -1,6 +1,6 @@
 ---
 name: doctrina-tributaria
-description: Busca en Jurisprudenciator el criterio de Hacienda y de los tribunales económico-administrativos. Úsala en cualquier cuestión fiscal española: consultas vinculantes de la Dirección General de Tributos, resoluciones del TEAC y de los TEAR, cómo tributa una operación en IVA, IRPF, Sociedades, ITP y AJD, Sucesiones y Donaciones o plusvalía, deducciones y exenciones, recargos y sanciones tributarias, y la preparación de alegaciones, recursos de reposición o reclamaciones económico-administrativas contra la Agencia Tributaria.
+description: "Busca en Jurisprudenciator el criterio de Hacienda y de los tribunales económico-administrativos. Úsala en cualquier cuestión fiscal española: consultas vinculantes de la Dirección General de Tributos, resoluciones del TEAC y de los TEAR, cómo tributa una operación en IVA, IRPF, Sociedades, ITP y AJD, Sucesiones y Donaciones o plusvalía, deducciones y exenciones, recargos y sanciones tributarias, y la preparación de alegaciones, recursos de reposición o reclamaciones económico-administrativas contra la Agencia Tributaria."
 ---
 
 # Doctrina tributaria

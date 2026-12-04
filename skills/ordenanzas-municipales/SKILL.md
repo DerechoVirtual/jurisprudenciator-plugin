@@ -1,6 +1,6 @@
 ---
 name: ordenanzas-municipales
-description: Busca y lee en Jurisprudenciator las ordenanzas y los reglamentos de los ayuntamientos españoles. Úsala cuando la cuestión dependa de la norma de un municipio: terrazas y ocupación de vía pública, ruido y horarios, zonas de bajas emisiones y movilidad, viviendas de uso turístico, licencias de obra o de actividad, residuos, animales, venta ambulante, o tributos municipales como el IBI, el ICIO, las tasas y la plusvalía; y al recurrir una multa o una liquidación de un ayuntamiento.
+description: "Busca y lee en Jurisprudenciator las ordenanzas y los reglamentos de los ayuntamientos españoles. Úsala cuando la cuestión dependa de la norma de un municipio: terrazas y ocupación de vía pública, ruido y horarios, zonas de bajas emisiones y movilidad, viviendas de uso turístico, licencias de obra o de actividad, residuos, animales, venta ambulante, o tributos municipales como el IBI, el ICIO, las tasas y la plusvalía; y al recurrir una multa o una liquidación de un ayuntamiento."
 ---
 
 # Ordenanzas municipales

@@ -6,7 +6,7 @@
   "author": {
     "name": "Derecho Virtual"
   },
-  "homepage": "https://jurisprudenciator.lexiaipro.org/plugins",
+  "homepage": "https://jurisprudenciator.com",
   "keywords": [
     "jurisprudenciator",
     "legal",
@@ -16,9 +16,9 @@
     "abogados"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/DerechoVirtual/jurisprudenciator/blob/main/plugins/jurisprudenciator/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/DerechoVirtual/jurisprudenciator-plugin/blob/main/PRIVACY.md",
   "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
-  "repository": "https://github.com/DerechoVirtual/jurisprudenciator",
-  "documentationUrl": "https://github.com/DerechoVirtual/jurisprudenciator/tree/main/plugins/jurisprudenciator",
+  "repository": "https://github.com/DerechoVirtual/jurisprudenciator-plugin",
+  "documentationUrl": "https://github.com/DerechoVirtual/jurisprudenciator-plugin#readme",
   "termsOfServiceUrl": "https://jurisprudenciator.lexiaipro.org/terminos-y-condiciones"
 }

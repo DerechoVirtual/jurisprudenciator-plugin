@@ -1,6 +1,6 @@
 ---
 name: perfil-de-estilo
-description: Aprende la forma de escribir del abogado a partir de 3 a 5 escritos suyos y guarda un perfil de estilo que usan todas las skills de redacción de los plugins de Jurisprudenciator. Se ejecuta la primera vez que se usa cualquiera de estos plugins (cuando aún no hay perfil) y cuando el abogado dice «aquí tienes mis modelos», «escribe como yo», «adapta el estilo a mis escritos» o «actualiza mi estilo».
+description: "Aprende la forma de escribir del abogado a partir de 3 a 5 escritos suyos y guarda un perfil de estilo que usan todas las skills de redacción de los plugins de Jurisprudenciator. Se ejecuta la primera vez que se usa cualquiera de estos plugins (cuando aún no hay perfil) y cuando el abogado dice «aquí tienes mis modelos», «escribe como yo», «adapta el estilo a mis escritos» o «actualiza mi estilo»."
 ---
 
 # Perfil de estilo del despacho

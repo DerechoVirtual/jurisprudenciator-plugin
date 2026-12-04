@@ -1,6 +1,6 @@
 ---
 name: vigilar-boe
-description: Consulta con Jurisprudenciator lo publicado en el BOE y en el BORME. Úsala cuando pregunten qué ha salido hoy o un día concreto en el BOE, por novedades legislativas de una materia o un periodo, por convocatorias de oposiciones, subvenciones o ayudas, por edictos, notificaciones, subastas o anuncios a nombre de una persona o un NIF, o por los actos del Registro Mercantil publicados en una fecha.
+description: "Consulta con Jurisprudenciator lo publicado en el BOE y en el BORME. Úsala cuando pregunten qué ha salido hoy o un día concreto en el BOE, por novedades legislativas de una materia o un periodo, por convocatorias de oposiciones, subvenciones o ayudas, por edictos, notificaciones, subastas o anuncios a nombre de una persona o un NIF, o por los actos del Registro Mercantil publicados en una fecha."
 ---
 
 # Vigilar el BOE y el BORME

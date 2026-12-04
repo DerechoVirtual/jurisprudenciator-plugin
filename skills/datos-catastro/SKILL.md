@@ -1,6 +1,6 @@
 ---
 name: datos-catastro
-description: Consulta en Jurisprudenciator los datos catastrales de un inmueble o una finca. Úsala cuando den una dirección, una referencia catastral, un polígono y parcela o unas coordenadas y haga falta identificar el inmueble; cuando pidan la referencia catastral, la superficie, el uso, el año de construcción, el coeficiente de participación o las fincas colindantes; y al preparar una compraventa, un arrendamiento, una herencia, una división de cosa común, un deslinde, un desahucio o una demanda que deba describir una finca.
+description: "Consulta en Jurisprudenciator los datos catastrales de un inmueble o una finca. Úsala cuando den una dirección, una referencia catastral, un polígono y parcela o unas coordenadas y haga falta identificar el inmueble; cuando pidan la referencia catastral, la superficie, el uso, el año de construcción, el coeficiente de participación o las fincas colindantes; y al preparar una compraventa, un arrendamiento, una herencia, una división de cosa común, un deslinde, un desahucio o una demanda que deba describir una finca."
 ---
 
 # Datos catastrales de un inmueble

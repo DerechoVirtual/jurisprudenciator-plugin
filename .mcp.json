@@ -12,24 +12,6 @@
       "title": "Google Drive",
       "description": "Buscar y leer los documentos del despacho en Google Drive."
     },
-    "Gmail": {
-      "type": "http",
-      "url": "",
-      "title": "Gmail",
-      "description": "Leer y preparar correos con clientes, procuradores y contrarios."
-    },
-    "Google Calendar": {
-      "type": "http",
-      "url": "",
-      "title": "Google Calendar",
-      "description": "Señalamientos, plazos y citas en el calendario."
-    },
-    "Microsoft 365": {
-      "type": "http",
-      "url": "https://microsoft365.mcp.claude.com/mcp",
-      "title": "Microsoft 365",
-      "description": "Outlook (correo y calendario), OneDrive, SharePoint y Teams con cuenta de trabajo."
-    },
     "Dropbox": {
       "type": "http",
       "url": "https://mcp.dropbox.com/mcp",
@@ -48,10 +30,5 @@
       "title": "DocuSign",
       "description": "Firma electrónica de hojas de encargo y documentos."
     }
-  },
-  "recommendedCategories": [
-    "legal-research",
-    "case-law",
-    "documents"
-  ]
+  }
 }
