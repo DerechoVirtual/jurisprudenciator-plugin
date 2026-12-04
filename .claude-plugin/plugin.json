@@ -1,7 +1,7 @@
 {
   "name": "jurisprudenciator",
   "displayName": "Jurisprudenciator",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Conector Jurisprudenciator para Claude y sus skills: cada vez que preguntas algo de Derecho español, Claude consulta la fuente oficial en vez de responder de memoria. Jurisprudencia (TS, AN, TSJ, AP, juzgados, TC y TJUE) con párrafo literal y ECLI, artículos de ley vigentes, verificación de las citas de un escrito, BOE y BORME, Registro Mercantil y doctrina registral, Hacienda y TEAC, ordenanzas municipales, Catastro, convenios colectivos e Inspección de Trabajo.",
   "author": {
     "name": "Derecho Virtual"

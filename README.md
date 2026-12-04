@@ -34,17 +34,20 @@ La primera vez que se vaya a redactar, Claude te pedirá entre 3 y 5 escritos tu
 aprenderá tu forma de escribir con la skill `perfil-de-estilo`. El perfil lo usan todos los plugins de
 Jurisprudenciator.
 
-## Conectores
+## Conector
 
-Si ya tienes Jurisprudenciator conectado en Claude con tu URL personal
-(https://jurisprudenciator.lexiaipro.org/instalacion), se usa ese; si no, conecta el que trae el plugin e
-inicia sesión con tu cuenta. El plugin trae también, opcionales, Google Drive, Dropbox, Box y DocuSign.
+El plugin trae un único conector, Jurisprudenciator. Si ya lo tienes conectado en Claude, se usa ese; si no,
+conecta el del plugin e inicia sesión con tu cuenta (https://jurisprudenciator.com/instalacion).
+
+Todas sus herramientas son de consulta: buscan y leen sentencias, artículos, publicaciones del BOE y del BORME,
+consultas y resoluciones tributarias, ordenanzas, convenios, datos catastrales y registrales. Ninguna envía
+mensajes, publica, borra, paga ni cambia permisos.
 
 ## Qué datos envía
 
 Las consultas jurídicas se envían al conector de Jurisprudenciator
 (`https://mcp.jurisprudenciator.lexiaipro.org/mcp`) con tu cuenta. Busca por la cuestión jurídica, nunca
-por los datos personales del cliente. Los conectores opcionales solo se usan si los conectas tú.
+por los datos personales del cliente.
 
 ## Ejemplos para la revisión
 
@@ -56,6 +59,6 @@ Usar datos ficticios y una cuenta de Jurisprudenciator autorizada. No utilizar e
 
 ## Resolución de problemas
 
-Si no aparecen las herramientas, conecta Jurisprudenciator en Claude y comprueba `estado`. Si la cuenta no tiene acceso o ha agotado su cuota, revisa su estado en la web. Si falta una fuente imprescindible, la skill se detiene: no se completa con citas inventadas. Los conectores del despacho son opcionales. Para un problema persistente, usa [Soporte](https://jurisprudenciator.lexiaipro.org/incidencias), indicando el plugin y el error sin adjuntar credenciales ni datos de clientes.
+Si no aparecen las herramientas, conecta Jurisprudenciator en Claude y comprueba `estado`. Si la cuenta no tiene acceso o ha agotado su cuota, revisa su estado en la web. Si falta una fuente imprescindible, la skill se detiene: no se completa con citas inventadas. Para un problema persistente, usa [Soporte](https://jurisprudenciator.lexiaipro.org/incidencias), indicando el plugin y el error sin adjuntar credenciales ni datos de clientes.
 
-[Privacidad de este plugin](PRIVACY.md): datos tratados, conectores opcionales y conservación.
+[Privacidad de este plugin](PRIVACY.md): datos tratados, conservación.

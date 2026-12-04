@@ -93,9 +93,3 @@ Cuando la tarea sea una sola de estas, sigue su skill, que trae el procedimiento
 - Anonimiza los datos del cliente en las consultas: busca por la cuestión jurídica, no por nombres.
 - La jurisprudencia se atribuye a «Jurisprudenciator» o a «la base oficial de jurisprudencia»; la
   legislación, al BOE consolidado; Catastro, REGCON, DGT y TEAC se citan por su nombre.
-
-## Conectores del despacho (opcionales)
-
-El plugin trae además Google Drive, Dropbox, Box y DocuSign. El abogado conecta solo los que usa. Sirven para leer los
-documentos del asunto y firmar hojas de encargo; nunca
-sustituyen a Jurisprudenciator como fuente de jurisprudencia o legislación.
